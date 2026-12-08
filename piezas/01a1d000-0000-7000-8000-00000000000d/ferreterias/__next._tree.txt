@@ -1,6 +1,6 @@
-:HL["/ferreteria-mundial-demo/_next/static/chunks/3_h-xhmz9bycz.css","style"]
+:HL["/ferreteria-mundial-demo/_next/static/chunks/0ojht7vaz7ccj.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"ferreterias","h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"itemId","t":"d","k":"01a1d000-0000-7000-8000-00000000000d","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"piezas","h":64,"c":"$Q2"}]]
-0:{"b":"bO3CUx1T4uxO2snKW1v7X","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ZD-UfRF8om2jRUIXN7U6b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

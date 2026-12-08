@@ -1,3 +1,3 @@
-:HL["/ferreteria-mundial-demo/_next/static/chunks/3_h-xhmz9bycz.css","style"]
+:HL["/ferreteria-mundial-demo/_next/static/chunks/0ojht7vaz7ccj.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"bO3CUx1T4uxO2snKW1v7X","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ZD-UfRF8om2jRUIXN7U6b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

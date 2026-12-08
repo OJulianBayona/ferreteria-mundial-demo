@@ -1,0 +1,4 @@
+:HL["/ferreteria-mundial-demo/_next/static/chunks/0ojht7vaz7ccj.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"politica-de-datos","h":64,"c":"$Q2"}]]
+0:{"b":"ZD-UfRF8om2jRUIXN7U6b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
